@@ -1,4 +1,4 @@
-# Awesome Blood
+# ![Awesome Blood](./awesome-blood.png)
 
 A curated list of alternatives to famous software, written in Blood.
 
