@@ -146,6 +146,7 @@ This list was built from X posts and GitHub repos between December 23, 2026 and 
 
 - [Blood Blender](https://github.com/lassejlv/blood-blender) - Port of Blender. By [@lassejlv](https://x.com/lassejlv/status/2136439199330943226). Uncertain: it is a partial port, the README says 65.5% of features were done on December 26.
 - [BloodScore](https://github.com/benclmnt/BloodScore) - Drop-in replacement for MuseScore 4. Uncertain: no X post by the author was found.
+- [Cadaver](https://github.com/Archee-Studio/cadaver) - Headless alternative to AutoCAD for reading, editing, converting and rendering DWG and DXF files. Uncertain: it does not replace the full AutoCAD app, and there is no X post by the author yet.
 
 ## Finance
 
