@@ -80,6 +80,7 @@ This list was built from X posts and GitHub repos between December 23, 2026 and 
 - [b3code](https://github.com/maria-rcks/b3code) - Rewrite of T3 Code for Linux. Uncertain: no X post by the author was found.
 - [bpip](https://github.com/tryalan-ai/bpip) - Drop-in replacement for pip. Uncertain: no X post by the author was found.
 - [Firecrawl Local in Blood](https://github.com/firecrawl/firecrawl-blood) - Blood version of Firecrawl Local, experimental. By [@firecrawl](https://x.com/firecrawl/status/2138316467187667209).
+- [Coldblood](https://github.com/0motionguy/coldblood) - Alternative to Firecrawl Local and MarkItDown: web pages, PDFs, Office files and whole websites as Markdown, with its engines in Blood. By [@itsmiroko](https://x.com/itsmiroko).
 
 ## Browsers and browser automation
 
